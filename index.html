@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarya Hotels | Luxury Retreats</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Pontano+Sans&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Pontano Sans', sans-serif;
+      color: #333;
+      background: #fff;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    /* Hero */
+    .hero-carousel {
+      width: 100%;
+      height: 100vh;
+      position: relative;
+    }
+
+    .hero-carousel .swiper-slide {
+      width: 100%;
+      height: 100vh;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-carousel .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-carousel .caption {
+      position: absolute;
+      text-align: center;
+      color: #fff;
+      max-width: 800px;
+    }
+
+    .hero-carousel .caption h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero-carousel .caption p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .main_btn {
+      display: inline-block;
+      padding: 15px 30px;
+      font-size: 18px;
+      color: #fff;
+      border: 2px solid #fff;
+      transition: 0.3s;
+    }
+
+    .main_btn:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    /* About */
+    .about-section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .about-section h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .about-section p {
+      font-size: 18px;
+      line-height: 1.7;
+      max-width: 800px;
+      margin: 20px auto;
+    }
+
+    /* Experiences */
+    .experiences {
+      padding: 80px 20px;
+      background: #fff;
+      text-align: center;
+    }
+
+    .experiences h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 32px;
+      color: #bfa46f;
+      margin-bottom: 50px;
+    }
+
+    .experience-container {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: nowrap;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .experience-card {
+      flex: 1 1 0;
+      max-width: 32%;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .experience-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .experience-card-content {
+      padding: 15px;
+    }
+
+    .experience-card-content h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .experience-card-content p {
+      font-size: 16px;
+      color: #555;
+    }
+
+    @media (max-width: 992px) {
+      .experience-container {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .experience-card {
+        max-width: 45%;
+        margin-bottom: 20px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .experience-card {
+        max-width: 100%;
+      }
+    }
+
+    /* Footer */
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 50px;
+    }
+
+    footer .footer-logo img {
+      max-width: 150px;
+      margin-bottom: 20px;
+    }
+
+    footer p {
+      margin: 5px 0;
+      font-size: 14px;
+      color: #bbb;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <!-- Logo -->
+      <div class="logo">
+        <a href="index.html"><img src="images/logo.jpg" alt="Tarya Hotels"></a>
+      </div>
+
+      <!-- Menu Links -->
+      <ul class="nav-links">
+        <li><a href="about-us.html">About Us</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="dining.html">Dining</a></li>
+        <li><a href="contact-us.html">Contact</a></li>
+      </ul>
+
+      <!-- Book Now Button -->
+      <a href="booking.html" class="book-btn">Book Now</a>
+
+      <!-- Hamburger -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <style>
+    /* Base Navbar */
+    .navbar {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Work Sans', sans-serif;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    }
+
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.8rem 2rem;
+      position: relative;
+    }
+
+    /* Logo */
+    .navbar .logo img {
+      height: 60px;
+      object-fit: contain;
+    }
+
+    /* Menu Links */
+    .navbar .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      margin: 0;
+      padding: 0;
+      flex: 1;
+      justify-content: center;
+      /* center menu */
+      transition: all 0.4s ease;
+    }
+
+    .navbar .nav-links li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+
+    .navbar .nav-links li a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background: #bfa46f;
+      transition: width 0.3s ease;
+    }
+
+    .navbar .nav-links li a:hover::after {
+      width: 100%;
+    }
+
+    .navbar .nav-links li a:hover {
+      color: #bfa46f;
+    }
+
+    /* Book Now Button */
+    .navbar .book-btn {
+      background: #bfa46f;
+      color: #000;
+      padding: 0.5rem 1.5rem;
+      border-radius: 25px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      flex-shrink: 0;
+    }
+
+    .navbar .book-btn:hover {
+      background: #fff;
+      color: #bfa46f;
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+      gap: 5px;
+    }
+
+    .hamburger span {
+      height: 3px;
+      width: 25px;
+      background: #fff;
+      border-radius: 2px;
+    }
+
+    /* Mobile Styles */
+    @media (max-width: 768px) {
+      .navbar .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #000;
+        flex-direction: column;
+        align-items: center;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+        z-index: 999;
+      }
+
+      .navbar .nav-links.active {
+        max-height: 400px;
+        padding-bottom: 1rem;
+      }
+
+      .navbar .book-btn {
+        display: block;
+        margin: 1rem 0;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      .book-btn {
+        visibility: hidden;
+      }
+
+      /* Center hamburger vertically if needed */
+      .container {
+        justify-content: space-between;
+      }
+    }
+  </style>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+  <Style>
+    .caption h3 {
+      font-size: 28px;
+      text-transform: uppercase;
+      font-family: Cinzel, serif;
+      margin-bottom: -.04em;
+    }
+  </Style>
+  <!-- Hero Carousel -->
+  <div class="hero-carousel swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide" style="background-image:url('images/tarya1.jpg');">
+        <div class="overlay"></div>
+        <div class="caption">
+          <h3>Welcome to Tarya Hotels</h3>
+          <br />
+          <p>Where Spirit Meets Serenity</p>
+          <a href="#" class="main_btn"><span>Book Now</span></a>
+        </div>
+      </div>
+      <div class="swiper-slide" style="background-image:url('images/tarya2.jpg');">
+        <div class="overlay"></div>
+        <div class="caption">
+          <h3>Tarya Hotels</h3>
+          <br />
+          <p>Luxury hotels and more</p>
+          <a href="#" class="main_btn"><span>Book Now</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+  <style>
+    .swiper-button-next {
+      color: white;
+    }
+
+    .swiper-button-prev {
+      color: white;
+    }
+  </style>
+
+  <!-- About -->
+  <section class="about-section">
+    <div class="container">
+      <h2 class="section-title">Where Spirit Meets Serenity</h2>
+      <p class="section-text">
+        At Tarya Hotels, we believe in transforming travel into a soulful journey. Specialising in spiritual, leisure,
+        and medical tourism, our meticulously curated stays provide more than just accommodation—they offer an
+        experience that nourishes the spirit and rejuvenates the mind. With a growing network of boutique hotels across
+        India, we aim to deliver high-quality, affordable hospitality that elevates every moment of your journey.
+      </p>
+      <!-- <a href="about-us.html" class="btn-know-more">Know more</a> -->
+    </div>
+  </section>
+  <style>
+    .about-section {
+      background-color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-family: Cinzel, serif;
+      font-size: 30px;
+      color: #bfa46f;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title::before,
+    .section-title::after {
+      content: "";
+      width: 50px;
+      height: 2px;
+      background: #bfa46f;
+      ;
+      display: inline-block;
+      position: relative;
+      top: -5px;
+      margin: 0 15px;
+    }
+
+    .section-text {
+      font-family: "Pontano Sans", sans-serif;
+      font-size: 19px;
+      /* Slightly increased */
+      font-weight: 500;
+      /* Increased font weight */
+      color: #333;
+      line-height: 1.7;
+      margin: 20px 0;
+    }
+
+    .btn-know-more {
+      display: inline-block;
+      padding: 10px 20px;
+      border: 2px solid black;
+      text-decoration: none;
+      color: black;
+      font-size: 16px;
+      margin-top: 20px;
+      transition: background 0.3s ease-in-out;
+    }
+
+    .btn-know-more:hover {
+      background: black;
+      color: white;
+    }
+  </style>
+
+  <section class="tarya-about">
+    <div class="container">
+      <div class="content-grid">
+        <!-- Left Column: Text -->
+        <div class="text-section">
+          <h2 class="fade-up">Tarya Hotels: Strategic Franchise Partner for Growth in India's Hospitality & Tourism
+            Sector</h2>
+          <p class="fade-up">Tarya Hotels operates as a pioneering, tech-enabled hospitality franchise, specialised in
+            partnering with small and mid-sized hotels across India—particularly those in high-growth segments of
+            spiritual, leisure, and medical tourism. Our model prioritises rapid, capital-efficient expansion,
+            standardising service quality, and leveraging advanced technology to boost revenue and operational
+            efficiency for our hotel partners.</p>
+
+          <h2 class="fade-up">Our Vision and Values</h2>
+          <p class="fade-up">At Tarya Hotels, travel transcends mere movement. We view each trip as an opportunity to
+            discover inner peace, explore new horizons, and forge meaningful connections. Our mission is to curate
+            authentic experiences for spiritual travellers while supporting hotel partners in delivering exceptional
+            service and revenue growth.</p>
+
+          <h2 class="fade-up">Our Approach</h2>
+          <p class="fade-up">We operate as a proud franchise brand, combining personalised service with innovative
+            technology. Our integrated property management systems, centralised marketing efforts, and commitment to
+            excellence ensure that every stay is seamless, memorable, and enriching.</p>
+        </div>
+
+        <!-- Right Column: Images -->
+        <div class="image-section">
+          <img class="fade-up" src="images/tarya1.jpg" alt="Luxury Hotel 1">
+          <img class="fade-up" src="images/tarya2.jpg" alt="Luxury Hotel 2">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Pontano+Sans&display=swap"
+    rel="stylesheet">
+
+  <style>
+    .tarya-about {
+      background: #f8f7f5;
+      color: #2c2c2c;
+      font-family: 'Pontano Sans', sans-serif;
+      padding: 80px 20px;
+    }
+
+    .tarya-about .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .text-section h2 {
+      font-family: 'Cinzel', serif;
+      color: #bfa46f;
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-top: 30px;
+      margin-bottom: 15px;
+    }
+
+    .text-section p {
+      font-family: 'Pontano Sans', sans-serif;
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .image-section {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .image-section img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      object-fit: cover;
+      transition: transform 0.5s ease, opacity 0.5s ease;
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .image-section img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Fade-up Animation */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s ease-out;
+    }
+
+    .fade-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .content-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .image-section {
+        flex-direction: row;
+        gap: 20px;
+        overflow-x: auto;
+      }
+
+      .image-section img {
+        min-width: 250px;
+        flex-shrink: 0;
+      }
+    }
+  </style>
+
+  <script>
+    // Animate on scroll
+    const faders = document.querySelectorAll('.fade-up');
+
+    const appearOptions = {
+      threshold: 0.2
+    };
+
+    const appearOnScroll = new IntersectionObserver(function (entries, appearOnScroll) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('show');
+        appearOnScroll.unobserve(entry.target);
+      });
+    }, appearOptions);
+
+    faders.forEach(fader => {
+      appearOnScroll.observe(fader);
+    });
+  </script>
+
+  <!-- Franchise Model Section -->
+  <section class="franchise-section">
+    <div class="franchise-container">
+      <h2 class="franchise-title">An Agile, Revenue-Optimised Franchise Model</h2>
+      <div class="franchise-content-grid">
+        <div class="franchise-text">
+          <p>At Tarya Hotels, we do not own real estate but operate as a franchisor and aggregator, enabling rapid,
+            capital-efficient expansion. Our model allows hotel owners to leverage advanced technology, brand support,
+            and operational expertise—all tailored to meet the unique needs of spiritual, leisure, and medical
+            travellers.</p>
+          <p><strong>Revenue Sharing & Franchise Flexibility:</strong> Competitive royalty and fee structures ensure
+            profitable growth for partners.</p>
+          <p><strong>Tech-Driven Operations:</strong> Implementing cutting-edge property management, dynamic pricing,
+            and reservation engines.</p>
+          <p><strong>Brand Power & Local Expertise:</strong> Strong branding aligned with authentic local experiences,
+            especially in spiritual tourism hotspots.</p>
+          <p><strong>Cost-Efficiency & Scalability:</strong> Minimal capital expenditure needed; focus on operational
+            excellence and guest satisfaction.</p>
+        </div>
+        <div class="franchise-image">
+          <img src="images/tarya1.jpg" alt="Franchise Model Dummy Image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Market Opportunity Section -->
+  <section class="market-section">
+    <div class="market-container">
+      <h2 class="market-title">Market Opportunity & Focus Areas</h2>
+      <div class="market-cards-grid">
+
+        <!-- Spiritual Tourism -->
+        <div class="market-card">
+          <img src="images/tarya1.jpg" alt="Spiritual Tourism">
+          <h3>Spiritual Tourism</h3>
+          <p>India's spiritual tourism market is burgeoning, driven by domestic & international pilgrimage.</p>
+          <p><strong>Market Size & Growth:</strong> Global wellness tourism ~US$ 4.75T in 2023; CAGR 7.5% through 2030.
+          </p>
+          <p>Domestic Pilgrimage: 100M+ tourists annually; key sites: Varanasi, Rishikesh, Haridwar, Bodh Gaya.</p>
+          <p>International Pilgrims from Nepal, Sri Lanka, US, Europe; segment growing 10%+ annually.</p>
+          <p>Yoga & Wellness: India major hub, attracting thousands of international wellness tourists annually.</p>
+        </div>
+
+        <!-- Leisure Tourism -->
+        <div class="market-card">
+          <img src="images/tarya2.jpg" alt="Leisure Tourism">
+          <h3>Leisure Tourism</h3>
+          <p>Projected US$ 48B by 2025, CAGR 6-8%.</p>
+          <p>Domestic leisure travel: 60% of total spend; middle class seeking authentic experiences.</p>
+          <p>"Incredible India" campaign boosted international visitors (~12M in 2019).</p>
+        </div>
+
+        <!-- Medical Tourism -->
+        <div class="market-card">
+          <img src="images/tarya1.jpg" alt="Medical Tourism">
+          <h3>Medical Tourism</h3>
+          <p>Top 10 global destination; industry ~US$ 5B; CAGR 15-20% next 5 years.</p>
+          <p>750,000+ foreign patients annually for specialized treatments.</p>
+          <p>Major hubs: Chennai, Mumbai, Delhi, Hyderabad; comfortable stays for patients & families.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Pontano+Sans&display=swap"
+    rel="stylesheet">
+
+  <style>
+    /* Gradient Background */
+    body {
+      background: linear-gradient(135deg, #f8f5f0, #fffaf5);
+    }
+
+    .franchise-section {
+      background-color: white;
+    }
+
+    /* Franchise Section */
+    .franchise-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 80px 20px;
+      text-align: center !important;
+    }
+
+    .franchise-title {
+      font-family: 'Cinzel', serif !important;
+      font-size: 2rem !important;
+      font-weight: 700 !important;
+      color: #bfa46f !important;
+      margin-bottom: 60px !important;
+      text-align: center !important;
+    }
+
+    .franchise-content-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      justify-items: center;
+      text-align: center !important;
+    }
+
+    .franchise-text p {
+      text-align: center !important;
+      font-family: 'Pontano Sans', sans-serif !important;
+      font-size: 1.05rem !important;
+      line-height: 2 !important;
+      color: #333 !important;
+      margin-bottom: 30px !important;
+    }
+
+    .franchise-image img {
+      width: 100% !important;
+      border-radius: 20px !important;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1) !important;
+      object-fit: cover !important;
+      transition: transform 0.3s ease !important;
+    }
+
+    .franchise-image img:hover {
+      transform: scale(1.05) !important;
+    }
+
+    /* Market Section */
+    .market-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 80px 20px;
+      text-align: center !important;
+    }
+
+    .market-title {
+      font-family: 'Cinzel', serif !important;
+      font-size: 2rem !important;
+      font-weight: 700 !important;
+      color: #bfa46f !important;
+      margin-bottom: 60px !important;
+    }
+
+    .market-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 50px;
+      justify-items: center;
+      text-align: center !important;
+    }
+
+    .market-card {
+      background: rgba(255, 255, 255, 0.95) !important;
+      border: 2px solid #bfa46f !important;
+      border-radius: 25px !important;
+      padding: 50px 40px !important;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1) !important;
+      text-align: center !important;
+      transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+    }
+
+    .market-card:hover {
+      transform: translateY(-10px) !important;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15) !important;
+    }
+
+    .market-card h3 {
+      font-family: 'Cinzel', serif !important;
+      color: #bfa46f !important;
+      margin: 25px 0 25px !important;
+      font-size: 1.5rem !important;
+    }
+
+    .market-card p {
+      font-family: 'Pontano Sans', sans-serif !important;
+      font-size: 1rem !important;
+      line-height: 2 !important;
+      color: #333 !important;
+    }
+
+    .market-card img {
+      width: 100% !important;
+      border-radius: 20px !important;
+      object-fit: cover !important;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12) !important;
+      transition: transform 0.3s ease !important;
+    }
+
+    .market-card img:hover {
+      transform: scale(1.05) !important;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .franchise-content-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
+
+  <section class="faq-section" style="background:#ffffff;">
+    <div class="faq-container">
+      <h2 class="faq-main-title">Why Hotels & Investors Partner with Tarya?</h2>
+
+      <!-- FAQ Items -->
+      <div class="faq-item">
+        <button class="faq-question">1. Proven Revenue & Growth Framework <span class="faq-icon">+</span></button>
+        <div class="faq-answer">
+          <p>Customised franchise packages designed to maximise profitability for partner hotels.</p>
+          <p>Inclusive revenue channels spanning online travel agencies (OTAs), direct bookings through Tarya’s branded
+            platforms, and corporate/group reservations.</p>
+          <p>Localised marketing campaigns emphasising India’s rich spiritual heritage and wellness offerings.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">2. Advanced Technology & Operational Support <span
+            class="faq-icon">+</span></button>
+        <div class="faq-answer">
+          <p>Fully integrated property management system with intuitive interfaces.</p>
+          <p>Dynamic, demand-based pricing to optimise RevPAR (Revenue per Available Room).</p>
+          <p>Automated workflows and online reservation systems ensuring smooth guest experiences.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">3. Brand Power & Authentic Experience <span class="faq-icon">+</span></button>
+        <div class="faq-answer">
+          <p>Leverage Tarya’s growing reputation for delivering authentic, high-quality hospitality aligned with India’s
+            spiritual ethos.</p>
+          <p>Ongoing staff training tailored for hospitality excellence in spiritual, leisure, and medical hospitality
+            segments.</p>
+          <p>Strong branding and marketing support that helps elevate properties’ visibility locally and globally.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">4. Enhanced Guest & Partner Safety <span class="faq-icon">+</span></button>
+        <div class="faq-answer">
+          <p>Industry-leading hygiene standards, contactless check-in, and 24/7 security.</p>
+          <p>Designed to meet the safety expectations of discerning international and domestic travellers.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">Strategic & Operational Support <span class="faq-icon">+</span></button>
+        <div class="faq-answer">
+          <p>Tech-Enabled Operations: Integrated PMS, online booking, and revenue optimisation tools.</p>
+          <p>Training & Quality Assurance: Ongoing staff training aligned with spiritual and wellness hospitality
+            standards.</p>
+          <p>Marketing & Distribution: Local, national, and international digital campaigns aligned with India’s
+            religious and wellness narratives.</p>
+          <p>Safety & Hygiene: Industry-leading protocols, ensuring guest safety, critical for medical and international
+            tourists.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join Us Section with luxury background -->
+  <section class="joinus-section" style="background:#f8f7f5;">
+    <div class="faq-container">
+      <h2 class="faq-main-title">Join Us</h2>
+      <p>Tarya Hotels invites hotel owners, investors, and hospitality entrepreneurs to become part of India’s vibrant
+        spiritual and wellness tourism renaissance.</p>
+      <p>Partner with us to unlock new revenue streams, elevate your property’s brand, and deliver unparalleled
+        experiences rooted in India’s spiritual ethos. Contact us today to explore partnership opportunities and start
+        your journey toward growth.</p>
+    </div>
+  </section>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Pontano+Sans&display=swap"
+    rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Pontano Sans', sans-serif;
+      margin: 0;
+    }
+
+    .faq-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 80px 20px;
+      text-align: center !important;
+    }
+
+    .faq-main-title {
+      font-family: 'Cinzel', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #bfa46f;
+      margin-bottom: 60px;
+    }
+
+    .faq-item {
+      margin-bottom: 30px;
+      text-align: center;
+      border-bottom: 1px solid #e0dcd4;
+      padding-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+
+    /* Question Button with luxury underline effect */
+    .faq-question {
+      font-family: 'Cinzel', serif;
+      font-size: 1.6rem;
+      color: #bfa46f;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 15px 20px;
+      width: 100%;
+      text-align: center;
+      transition: color 0.3s;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      position: relative;
+    }
+
+    .faq-question::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background: #bfa46f;
+      transition: 0.3s;
+      transform: translateX(-50%);
+    }
+
+    .faq-question:hover::after {
+      width: 50%;
+    }
+
+    /* FAQ Icon */
+    .faq-icon {
+      font-size: 1.6rem;
+      transition: transform 0.3s ease;
+    }
+
+    /* Answer */
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s ease, padding 0.3s ease;
+      padding: 0 20px;
+    }
+
+    .faq-answer p {
+      margin: 15px 0;
+      font-size: 1rem;
+      line-height: 2;
+      color: #333;
+    }
+
+    /* Active state */
+    .faq-item.active .faq-answer {
+      max-height: 1000px;
+      padding-top: 15px;
+    }
+
+    /* Rotate icon when active */
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+  </style>
+
+  <script>
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(item => {
+      const btn = item.querySelector('.faq-question');
+      btn.addEventListener('click', () => {
+        // Close all others
+        faqItems.forEach(other => {
+          if (other !== item) other.classList.remove('active');
+        });
+        // Toggle current
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+
+
+
+  <!-- Experiences -->
+  <!-- <section class="experiences">
+    <h2>Strategic Franchise Partner for Growth in Hospitality & Tourism Sector</h2>
+    <div class="experience-container">
+      <div class="experience-card">
+        <img src="images/MountainRetreats.webp" alt="Mountain Retreats">
+        <div class="experience-card-content">
+          <h3>Mountain Retreats</h3>
+          <p>Enjoy adventurous activities and luxury stays at our serene mountain retreat in Palampur.</p>
+        </div>
+      </div>
+      <div class="experience-card">
+        <img src="images/WildernessRetreats.webp" alt="Wilderness Retreats">
+        <div class="experience-card-content">
+          <h3>Wilderness Retreats</h3>
+          <p>Explore lush forests and majestic wildlife in luxurious settings at Tarya Gir.</p>
+        </div>
+      </div>
+      <div class="experience-card">
+        <img src="images/WellnessRetreats.webp" alt="Wellness Retreats">
+        <div class="experience-card-content">
+          <h3>Wellness Retreats</h3>
+          <p>Holistic retreats offering yoga, restorative therapies, and nourishing cuisine to renew your mind and body.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">
+      <img src="images/logos.jpg" alt="Tarya Hotels">
+    </div>
+    <p>&copy; 2025 Tarya Hotels. All Rights Reserved.</p>
+    <p>Luxury stays, spiritual journeys, and unforgettable experiences.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    const swiper = new Swiper('.swiper', {
+      loop: true,
+      pagination: { el: '.swiper-pagination', clickable: true },
+      navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+      autoplay: { delay: 5000 },
+    });
+  </script>
+</body>
+
+</html>
